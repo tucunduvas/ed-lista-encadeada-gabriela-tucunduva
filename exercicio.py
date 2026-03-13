@@ -92,5 +92,5 @@ lista2.insert_beginning(10)
 lista2.print_list()
 lista2.search(1)
 lista3 = LinkedList()
-lista2.is_empty()
+lista3.is_empty()
 
