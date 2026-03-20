@@ -49,5 +49,5 @@ class Stack:
 
 pilha = Stack()
 
-pilha.push("algoritmo")
+pilha.push("ALGORITMO")
 pilha.desempilhar()
